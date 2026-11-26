@@ -1,5 +1,5 @@
 {
-  "_updated": "2026-11-23",
+  "_updated": "2026-11-26",
   "_note": "GoatCounter 会话去重访问数；带查询串的命中已并入对应基础路径",
   "/": 2,
   "/ecdis-standards-roadmap.html": 2,
@@ -7,7 +7,7 @@
   "/tools.html": 1,
   "/objl.html": 1,
   "/about.html": 1,
-  "/s52.html": 1,
+  "/s52.html": 2,
   "/attr.html": 1,
   "/s57-s101.html": 1,
   "/archive.html": 1,
